@@ -82,7 +82,7 @@ plt.axis('off')
 
 ### Display the result of Closing
 
-<img width="389" height="410" alt="download" src="https://github.com/user-attachments/assets/2ca1fb83-4c07-4705-a0c1-5913e6757ef7" />
+<img width="389" height="410" alt="download" src="https://github.com/user-attachments/assets/c25a0d7b-b9cc-4fa0-b041-ace526cfa458" />
 
 
 ## Result
